@@ -47,6 +47,6 @@ python file_organizer.py
 
 ## 📸 Preview
 
-(Add a screenshot here)
+<img width="655" height="813" alt="image" src="https://github.com/user-attachments/assets/ff9815ba-5b5a-4f07-802d-9791a6394664" />
 
 Made with ♡ using Python & Tkinter
